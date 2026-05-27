@@ -65,7 +65,7 @@
         		 <dependency>
             <groupId>com.mobiera.libs</groupId>
             <artifactId>aircast-api-jakarta</artifactId>
-            <version>1.4</version>
+            <version>1.5</version>
         </dependency>
         
         <dependency>
